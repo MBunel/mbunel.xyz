@@ -8,9 +8,8 @@
 #+BEGIN_abstract
 Ce document est la mise en forme d'un notebook utilisé dans le cadre d'une [[https://dphn.parisgeo.cnrs.fr/formation/API.html][formation]] d'introduction à la manipulation d'APIs web. Cette formation a initialement été dispensée le 12 février 2025, dans le cadre des activités de la transversalité [[https://dphn.parisgeo.cnrs.fr/][Données et protocoles dans les Humanités Numériques]] de l'UMR [[https://geographie-cites.cnrs.fr/][Géographie-cités]].
 
-Le [[https://gitlab.huma-num.fr/mbunel/formation-apis/-/raw/main/Support/diapo.pdf?ref_type=heads][supporte de formation]] associé, le [[https://gitlab.huma-num.fr/mbunel/formation-apis/-/blob/main/TP/TP_api.ipynb?ref_type=heads][/notebook/ du TP]] et les [[https://gitlab.huma-num.fr/mbunel/formation-apis][sources du projet]] sont disponibles sous les termes de la licence [[https://creativecommons.org/licenses/by-sa/4.0/deed.fr][CC-BY-SA 4.0]] (Attribution — Partage dans les mêmes conditions).
+Le [[https://gitlab.huma-num.fr/mbunel/formation-apis/-/raw/main/Support/diapo.pdf?ref_type=heads][support de formation]] associé, le [[https://gitlab.huma-num.fr/mbunel/formation-apis/-/blob/main/TP/TP_api.ipynb?ref_type=heads][/notebook/ du TP]] et les [[https://gitlab.huma-num.fr/mbunel/formation-apis][sources du projet]] sont disponibles sous les termes de la licence [[https://creativecommons.org/licenses/by-sa/4.0/deed.fr][CC-BY-SA 4.0]] (Attribution — Partage dans les mêmes conditions).
 #+END_abstract
-
 
 Ce notebook décrit un exemple d'utilisation chaînée de trois API. L'objectif est de présenter différentes API utiles et de montrer le travail de "plomberie" qu'il est parfois nécessaire d'effectuer pour combiner différentes API.
 
@@ -244,8 +243,7 @@ querystring = {
 querystring_str = urllib.parse.urlencode(querystring, safe=",:-")
 #+end_src
 
-La liste complète des paramètres est disponible
-[[https://geoservices.ign.fr/documentation/services/api-et-services-ogc/itineraires/documentation-du-service-du-calcul][ici]].
+La liste complète des paramètres est disponible [[https://geoservices.ign.fr/documentation/services/api-et-services-ogc/itineraires/documentation-du-service-du-calcul][ici]].
 
 #+begin_src python
 # Exécution de la requête
