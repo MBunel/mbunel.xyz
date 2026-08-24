@@ -103,8 +103,8 @@ support scientifique et technique sur cette question.
 
 - 2016-2017, ERC WorldSeastem (ERC n^o [[https://cordis.europa.eu/project/id/313847/fr][313847]], coord. César Ducruet).
 - 2017-2022, ANR CHOUCAS ([[https://anr.fr/Projet-ANR-16-CE23-0018][ANR-16-CE23-0018]], coord. [[https://orcid.org/0000-0002-1101-1333][Ana-Maria Olteanu-Raimond,]] LaSTIG, Univ. Gustave Eiffel, IGN, ENSG).
-- 2025-… , ANR OCEANLINKS (coord. [[https://orcid.org/0000-0002-2968-9038][Marion Maisonobe]], UMR Géographie-cités, CNRS).
-- 2026-… , C-PARLA ([[https://www.pamir.fr/projets-soutenus/c-parla/][IDF-DIM-PAMIR-2026-7-001]], coord. [[https://www.umr-lastig.fr/nathalie-abadie/][Nathalie Abbadie]], LaSTIG, Univ. Gustave Eiffel, IGN, ENSG et [[https://crh.ehess.fr/index.php/mouseion/article/view/crh.ehess.fr/crh.ehess.fr/docannexe/file/9936/crh.ehess.fr/www.univ-rennes2.fr/docannexe/fichier/1088/index.php?5206][Bertrand Duménieu]], CRH, EHESS).
+- 2025-… , ANR OCEANLINKS ([[https://anr.fr/Projet-ANR-25-CE55-1092][ANR-25-CE55-1092]] ; coord. [[https://orcid.org/0000-0002-2968-9038][Marion Maisonobe]], UMR Géographie-cités, CNRS).
+- 2026-… , C-PARLA ([[https://www.pamir.fr/projets-soutenus/c-parla/][IDF-DIM-PAMIR-2026-7-001]] ; coord. [[https://www.umr-lastig.fr/nathalie-abadie/][Nathalie Abbadie]], LaSTIG, Univ. Gustave Eiffel, IGN, ENSG et [[https://crh.ehess.fr/index.php/mouseion/article/view/crh.ehess.fr/crh.ehess.fr/docannexe/file/9936/crh.ehess.fr/www.univ-rennes2.fr/docannexe/fichier/1088/index.php?5206][Bertrand Duménieu]], CRH, EHESS).
 
 ** Évaluations  :noexport:
 
