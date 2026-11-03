@@ -4,7 +4,6 @@
 #+OPTIONS: toc:nil num:nil
 
 * À venir
-- *2 septembre 2026,* /"Enrichment and analysis of the Marine Station atlas",/ presentation at the [[https://event.fourwaves.com/wcms2026/pages][3rd Biennial World Congress of Marine Stations]].
 - *17 novembre 2026,* Atelier /Incertitudes et imprécisions en géomatique,/ ([[https://sageo2026.sciencesconf.org/][SAGEO 2026]]).
 
 * Archives
