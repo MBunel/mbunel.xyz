@@ -4,7 +4,6 @@
 #+OPTIONS: toc:nil num:nil
 
 * À venir
-- *17 novembre 2026,* Atelier /Incertitudes et imprécisions en géomatique,/ ([[https://sageo2026.sciencesconf.org/][SAGEO 2026]]).
 
 * Archives
 #+INCLUDE: "archives.org" :lines "2-" :minlevel 2
