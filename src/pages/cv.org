@@ -113,6 +113,7 @@ support scientifique et technique sur cette question.
 + 2026 Programming Historians
 
 ** Évènements organisés
+
 + 2026, Journée d'étude [[https://dphn.parisgeo.cnrs.fr/journee/modeliser_le_reel.html][« Du réel aux modèles »]] (co-organisation avec [[https://orcid.org/0009-0005-0983-388X][Marion Albertelli]], AME-SPLOTT).
 + 2025, Workshop [[https://2025.computational-humanities-research.org/workshops/][« /Computational Notebooks for Digital Humanities/ »]] à la conférence [[https://2025.computational-humanities-research.org/][CRH 2025]] (co-organisation dans le cadre du [[https://gt-notebook.gitpages.huma-num.fr/site_quarto/][GT Notebook]]).
 + 2023, Journée d'étude [[https://mbunel.github.io/journee-BigDataGeographiques-2023/][« Big Data et données spatialisées »]] (co-organisation avec [[https://orcid.org/0000-0002-8676-8058][Laurent Caraffa]], LaSTIG, Univ. Gustave Eiffel, IGN, ENSG).
@@ -121,13 +122,14 @@ support scientifique et technique sur cette question.
 
 - 2024-… , co-animateur du [[https://gt-notebook.gitpages.huma-num.fr/site_quarto/][GT Notebook]].
 - 2024-… , co-animateur de la transversalité [[https://dphn.parisgeo.cnrs.fr/][/« Données et protocoles dans les humanités numériques »/]] de l'UMR [[https://geographie-cites.cnrs.fr/][Géographie-cités]].
-- /À venir (2027),/ co-animateur de l'action de recherche « incertitude épistémique » du GDR MaGIS.
+- 2027-…, co-animateur de l'action de recherche « [[https://groupes.renater.fr/wiki/incertitude-magis/index][incertitude épistémique]] » du GDR MaGIS.
   
 * Responsabilités 
 
 - 2024-… , co-responsable de la [[https://psigehess.hypotheses.org/][plateforme géomatique et humanités numériques]] de l'EHESS. 
 - 2026-… , référent du pôle géomatique de l'UMR Géographie-cités.
-- 2026-… , référent science ouverte et HAL de l’UMR Géographie-cités (par intérim).
+- 2026-… , référent science ouverte et HAL de l’UMR Géographie-cités.
+- 2027-…, membre du comité éditorial de la [[https://rzine.fr/][revue RZine]].
   
 * Enseignements :noexport:
 
@@ -174,6 +176,7 @@ cathographie et géomatique (/master Carthagéo,/ 2016).
 |------------+-----------------------+-------------------------------|
 
 * Publications
+
 #+Begin_see
 Seules les publications mentionées dans cette page sont listées ci-dessous. Pour voir l'entièreté de mes publications vous pouvez consulter la  [[url_for:pages,slug=publications][page /publications/]].
 #+end_see
